@@ -17,11 +17,11 @@
         "composer-runtime-api": "^2",
         "codeception/codeception": "^5.0",
         "codeception/module-webdriver": "^4.0",
-        "eloquent/composer-npm-bridge": "^5.0",
         "guzzlehttp/guzzle": ">=6.5.8",
         "ramsey/uuid": "^4.1",
         "symfony/process": "^7.4.22",
-        "tr33m4n/codeception-module-percy-environment": "^2.0"
+        "tr33m4n/codeception-module-percy-environment": "^2.0",
+        "tr33m4n/composer-npm-bridge": "^5.1"
     },
     "autoload": {
         "psr-4": {
@@ -41,7 +41,7 @@
         "optimize-autoloader": true,
         "sort-packages": true,
         "allow-plugins": {
-            "eloquent/composer-npm-bridge": true
+            "tr33m4n/composer-npm-bridge": true
         }
     },
     "scripts": {
