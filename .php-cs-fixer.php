@@ -4,7 +4,9 @@ use AdamWojs\PhpCsFixerPhpdocForceFQCN\Fixer\Phpdoc\ForceFQCNFixer;
 
 $finder = PhpCsFixer\Finder::create()->in(__DIR__ . '/src');
 
-return (new PhpCsFixer\Config)->registerCustomFixers([new ForceFQCNFixer()])
+return (new PhpCsFixer\Config)
+    ->registerCustomFixers([new ForceFQCNFixer()])
+    ->setUnsupportedPhpVersionAllowed(true)
     ->setRules([
         '@PSR2' => true,
         'blank_line_after_opening_tag' => true,
